@@ -52,7 +52,8 @@ try {
 			exit 0 # success
 		}
 	}
-	throw "No folder '$folderName' in '$path' (yet)"
+	"🤷 Sorry, there's no folder '$folderName' under $path."
+	exit 1
 } catch {
 	"⚠️ ERROR: $($Error[0]) (at line $($_.InvocationInfo.ScriptLineNumber))"
 	exit 1

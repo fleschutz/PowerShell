@@ -30,7 +30,7 @@ try {
 		}
 	}
 	if ($basename -eq "") {
-		Write-Host "🤷‍ Sorry, I don't know '$term'. Let's search for it: " -noNewline
+		Write-Host "🤷 Sorry, I don't know '$term'. Let's search for it: " -noNewline
 		Write-Host "https://qwant.com/?q=what+is+$term" -foregroundColor blue -noNewline
 		Write-Host " (Ctrl+Click to open link)"
 	}
