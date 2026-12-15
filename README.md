@@ -381,3 +381,8 @@ Mega Collection of PowerShell Scripts
 📜 License & Copyright
 -----------------------
 This open source project is licensed under the CC0-1.0 license. All trademarks are the property of their respective owners.
+
+## See also
+
+Authors distributing commercial variants of these scripts may use [PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) ([VS Code extension](https://github.com/PELock/PowerShell-Pro-Obfuscator-VSCode-Extension)).
+
