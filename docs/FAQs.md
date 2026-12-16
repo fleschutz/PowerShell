@@ -184,6 +184,9 @@ Want to use the PowerShell scripts everywhere on the command-line? Then you need
 * On success exit with error code 0 (**exit 0**), otherwise print the error with keyword **ERROR:** (to support log parsers) and exit the error code (mostly 1)
  </details>
 
+<details><summary>How to protect my PowerShell scripts?</summary>
+See [PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) for details.
+</details>
 
 <details><summary>How to contribute or how to report a bug?</summary>
 
@@ -192,7 +195,7 @@ Want to use the PowerShell scripts everywhere on the command-line? Then you need
 **Or even better: Fork the repository, add or fix the script and submit a pull request, so others can participate too.**
 </details>
 
-<details><summary>How to donate to this project?</summary>
+<details><summary>How to donate?</summary>
 
 **Please follow this link:** [https://www.paypal.com/paypalme/Fleschutz](https://www.paypal.com/paypalme/Fleschutz) &nbsp; ❤️ **Thank you for your help!**
 </details>
