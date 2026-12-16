@@ -185,6 +185,7 @@ Want to use the PowerShell scripts everywhere on the command-line? Then you need
  </details>
 
 <details><summary>How to protect my PowerShell scripts?</summary>
+ 
 See [PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) for details.
 </details>
 
