@@ -69,4 +69,4 @@ Write-Host "NOTE: Type 'help' for the help system, or 'Get-Help <NAME>' to displ
 exit 0 # success
 ```
 
-*(page auto-generated from PowerShell script by convert-ps2md.ps1 as of 11/18/2026 14:18:52)*
+*(page auto-generated from PowerShell script by convert-ps2md.ps1 as of 12/18/2026 10:45:22)*

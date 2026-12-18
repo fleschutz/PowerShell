@@ -74,7 +74,7 @@ try {
 		}
 	}
 	if ($basename -eq "") {
-		Write-Host "🤷‍ Sorry, I don't know '$term'. Let's search for it: " -noNewline
+		Write-Host "🤷 Sorry, I don't know '$term'. Let's search for it: " -noNewline
 		Write-Host "https://qwant.com/?q=what+is+$term" -foregroundColor blue -noNewline
 		Write-Host " (Ctrl+Click to open link)"
 	}
@@ -85,4 +85,4 @@ try {
 }
 ```
 
-*(page auto-generated from PowerShell script by convert-ps2md.ps1 as of 11/18/2026 14:18:52)*
+*(page auto-generated from PowerShell script by convert-ps2md.ps1 as of 12/18/2026 10:45:22)*
