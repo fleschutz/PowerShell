@@ -43,7 +43,7 @@ try {
 	& git -C "$path" remote get-url origin
         if ($lastExitCode -ne 0) { throw "'git remote get-url origin' failed with exit code $lastExitCode" }
 
-	& git -C "$path" fetch --all --recurse-submodules --prune --prune-tags --force
+	& git -C "$path" fetch --all --recurse-submodules 
 	if ($lastExitCode -ne 0) { throw "'git fetch' failed with exit code $lastExitCode" }
 
 	$currentBranch = (git -C "$path" rev-parse --abbrev-ref HEAD)
