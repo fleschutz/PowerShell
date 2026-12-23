@@ -33,6 +33,7 @@ function ListCryptoRates {
 	ListCryptoRate GALA  "Gala"
 	ListCryptoRate ETH   "Ethereum"
 	ListCryptoRate LTC   "Litecoin"
+	ListCryptoRate XNO   "Nano"
 	ListCryptoRate TRUMP "Official Trump"
 	ListCryptoRate DOT   "Polkadot"
 	ListCryptoRate MATIC "Polygon"

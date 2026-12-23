@@ -41,6 +41,7 @@ function ListCryptoRates {
 	ListCryptoRate TRUMP "Official Trump"
 	ListCryptoRate WBTC  "Wrapped Bitcoin"
 	ListCryptoRate XLM   "Stellar"
+	ListCryptoRate XNO   "Nano"
 	ListCryptoRate XRP   "XRP"
 	ListCryptoRate UNI   "Uniswap"
 	ListCryptoRate USDC  "USD Coin"
