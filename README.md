@@ -380,4 +380,4 @@ Mega Collection of PowerShell Scripts
 
 📜 License
 -----------
-All PowerShell scripts are Free and Open Source under the permissive [MIT license](https://github.com/fleschutz/PowerShell/blob/main/LICENSE).
+All PowerShell scripts are Free and Open Source under the permissive [MIT License](https://github.com/fleschutz/PowerShell/blob/main/LICENSE).
