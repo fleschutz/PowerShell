@@ -103,7 +103,7 @@ try {
 	& git -C "$path" remote get-url origin
         if ($lastExitCode -ne 0) { throw "'git remote get-url origin' failed with exit code $lastExitCode" }
 
-	& git -C "$path" fetch --all --recurse-submodules --prune --prune-tags --force
+	& git -C "$path" fetch --all --recurse-submodules 
 	if ($lastExitCode -ne 0) { throw "'git fetch' failed with exit code $lastExitCode" }
 
 	$currentBranch = (git -C "$path" rev-parse --abbrev-ref HEAD)
@@ -130,4 +130,4 @@ try {
 }
 ```
 
-*(page auto-generated from PowerShell script by convert-ps2md.ps1 as of 12/18/2026 10:45:18)*
+*(page auto-generated from PowerShell script by convert-ps2md.ps1 as of 01/02/2027 10:10:47)*

@@ -52,6 +52,7 @@ function ListCryptoRates {
 	ListCryptoRate GALA  "Gala"
 	ListCryptoRate ETH   "Ethereum"
 	ListCryptoRate LTC   "Litecoin"
+	ListCryptoRate XNO   "Nano"
 	ListCryptoRate TRUMP "Official Trump"
 	ListCryptoRate DOT   "Polkadot"
 	ListCryptoRate MATIC "Polygon"
@@ -76,4 +77,4 @@ try {
 }
 ```
 
-*(page auto-generated from PowerShell script by convert-ps2md.ps1 as of 12/18/2026 10:45:17)*
+*(page auto-generated from PowerShell script by convert-ps2md.ps1 as of 01/02/2027 10:10:45)*
