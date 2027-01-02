@@ -378,6 +378,6 @@ Mega Collection of PowerShell Scripts
 * Create a [Pull Request](https://github.com/fleschutz/PowerShell/pulls) if you'd like to improve something.
 
 
-📜 License & Copyright
------------------------
-This open source project is licensed under the CC0-1.0 license. All trademarks are the property of their respective owners.
+📜 License
+-----------
+All PowerShell scripts are Free and Open Source under the permissive [MIT license](https://github.com/fleschutz/PowerShell/blob/main/LICENSE).
